@@ -1,0 +1,24 @@
+{
+  "name": "desktop-fault-diagnosis-frontend",
+  "version": "1.1.0",
+  "private": true,
+  "description": "台式机故障诊断专家系统 - 前端（Vue3 + Vite + ElementPlus）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "element-plus": "^2.9.1",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

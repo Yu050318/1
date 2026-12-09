@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台式机故障诊断专家系统</title>
+    <script>
+      // 提前定主题，避免首屏白闪。
+      // 默认深色 —— 这套界面是按深色控制台设计的（玻璃拟态 + 霓虹光晕只在深色下成立）。
+      // 用户在右上角切过之后以 localStorage 为准。
+      try {
+        var saved = localStorage.getItem('dfd-theme')
+        var t = saved || 'dark'
+        document.documentElement.classList.add(t === 'dark' ? 'dark' : 'light')
+      } catch (e) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

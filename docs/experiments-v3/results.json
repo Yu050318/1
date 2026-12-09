@@ -1,0 +1,619 @@
+{
+  "seed": 20261027,
+  "cases_per_noise": 500,
+  "total_cases": 2000,
+  "data_type": "synthetic",
+  "missing_rate": 0.1,
+  "assumptions": "Balanced F59 binary truth; three conditionally independent test reports; iid flips and missingness; E130/E133 held true. No real-device accuracy claim. Strict-rule forced score is a closed-world scoring baseline only; application retains unknown.",
+  "metrics": [
+    {
+      "noise": 0.0,
+      "method": "标准D-S",
+      "n": 500,
+      "coverage": 0.988,
+      "selective_accuracy": 1.0,
+      "accepted_error_rate": 0.0,
+      "forced_accuracy": 0.998,
+      "overconfident_error_rate": 0.0,
+      "brier": 0.001924389125,
+      "mean_unknown": 0.046113,
+      "median_ms": 0.006199999916134402
+    },
+    {
+      "noise": 0.0,
+      "method": "仅折扣D-S",
+      "n": 500,
+      "coverage": 0.988,
+      "selective_accuracy": 1.0,
+      "accepted_error_rate": 0.0,
+      "forced_accuracy": 0.998,
+      "overconfident_error_rate": 0.0,
+      "brier": 0.0030703766101774763,
+      "mean_unknown": 0.06964383275,
+      "median_ms": 0.005200000487093348
+    },
+    {
+      "noise": 0.0,
+      "method": "折扣+Yager",
+      "n": 500,
+      "coverage": 0.988,
+      "selective_accuracy": 1.0,
+      "accepted_error_rate": 0.0,
+      "forced_accuracy": 0.998,
+      "overconfident_error_rate": 0.0,
+      "brier": 0.0030703766101774763,
+      "mean_unknown": 0.06964383275,
+      "median_ms": 0.005099999725644011
+    },
+    {
+      "noise": 0.0,
+      "method": "Noisy-OR",
+      "n": 500,
+      "coverage": 1.0,
+      "selective_accuracy": 0.898,
+      "accepted_error_rate": 0.102,
+      "forced_accuracy": 0.898,
+      "overconfident_error_rate": 0.0,
+      "brier": 0.06715625,
+      "mean_unknown": 0.0,
+      "median_ms": 1.2144000002081157
+    },
+    {
+      "noise": 0.0,
+      "method": "严格规则",
+      "n": 500,
+      "coverage": 0.398,
+      "selective_accuracy": 1.0,
+      "accepted_error_rate": 0.0,
+      "forced_accuracy": 0.898,
+      "overconfident_error_rate": 0.102,
+      "brier": 0.102,
+      "mean_unknown": 0.0,
+      "median_ms": 0.3303000003143097
+    },
+    {
+      "noise": 0.1,
+      "method": "标准D-S",
+      "n": 500,
+      "coverage": 0.948,
+      "selective_accuracy": 0.9345991561181435,
+      "accepted_error_rate": 0.062,
+      "forced_accuracy": 0.924,
+      "overconfident_error_rate": 0.018,
+      "brier": 0.05618653493747748,
+      "mean_unknown": 0.05137951430042666,
+      "median_ms": 0.006299999768089037
+    },
+    {
+      "noise": 0.1,
+      "method": "仅折扣D-S",
+      "n": 500,
+      "coverage": 0.932,
+      "selective_accuracy": 0.9570815450643777,
+      "accepted_error_rate": 0.04,
+      "forced_accuracy": 0.924,
+      "overconfident_error_rate": 0.012,
+      "brier": 0.05507210454410501,
+      "mean_unknown": 0.07829005435317207,
+      "median_ms": 0.0052999994295532815
+    },
+    {
+      "noise": 0.1,
+      "method": "折扣+Yager",
+      "n": 500,
+      "coverage": 0.766,
+      "selective_accuracy": 0.9817232375979112,
+      "accepted_error_rate": 0.014,
+      "forced_accuracy": 0.924,
+      "overconfident_error_rate": 0.006,
+      "brier": 0.059385115680214234,
+      "mean_unknown": 0.19399465300000002,
+      "median_ms": 0.005099999725644011
+    },
+    {
+      "noise": 0.1,
+      "method": "Noisy-OR",
+      "n": 500,
+      "coverage": 1.0,
+      "selective_accuracy": 0.8,
+      "accepted_error_rate": 0.2,
+      "forced_accuracy": 0.8,
+      "overconfident_error_rate": 0.09,
+      "brier": 0.1569921875,
+      "mean_unknown": 0.0,
+      "median_ms": 1.2294499997551611
+    },
+    {
+      "noise": 0.1,
+      "method": "严格规则",
+      "n": 500,
+      "coverage": 0.304,
+      "selective_accuracy": 0.993421052631579,
+      "accepted_error_rate": 0.002,
+      "forced_accuracy": 0.8,
+      "overconfident_error_rate": 0.2,
+      "brier": 0.2,
+      "mean_unknown": 0.0,
+      "median_ms": 0.3352500002620218
+    },
+    {
+      "noise": 0.2,
+      "method": "标准D-S",
+      "n": 500,
+      "coverage": 0.888,
+      "selective_accuracy": 0.8333333333333334,
+      "accepted_error_rate": 0.148,
+      "forced_accuracy": 0.816,
+      "overconfident_error_rate": 0.048,
+      "brier": 0.122894617530587,
+      "mean_unknown": 0.05179946260766651,
+      "median_ms": 0.006299999768089037
+    },
+    {
+      "noise": 0.2,
+      "method": "仅折扣D-S",
+      "n": 500,
+      "coverage": 0.85,
+      "selective_accuracy": 0.9035294117647059,
+      "accepted_error_rate": 0.082,
+      "forced_accuracy": 0.816,
+      "overconfident_error_rate": 0.026,
+      "brier": 0.11581356482247789,
+      "mean_unknown": 0.0815940121313472,
+      "median_ms": 0.005300000339047983
+    },
+    {
+      "noise": 0.2,
+      "method": "折扣+Yager",
+      "n": 500,
+      "coverage": 0.554,
+      "selective_accuracy": 0.9602888086642599,
+      "accepted_error_rate": 0.022,
+      "forced_accuracy": 0.816,
+      "overconfident_error_rate": 0.012,
+      "brier": 0.11495802937746194,
+      "mean_unknown": 0.30606618525,
+      "median_ms": 0.005199999577598646
+    },
+    {
+      "noise": 0.2,
+      "method": "Noisy-OR",
+      "n": 500,
+      "coverage": 1.0,
+      "selective_accuracy": 0.736,
+      "accepted_error_rate": 0.264,
+      "forced_accuracy": 0.736,
+      "overconfident_error_rate": 0.172,
+      "brier": 0.23365625,
+      "mean_unknown": 0.0,
+      "median_ms": 1.2108000000807806
+    },
+    {
+      "noise": 0.2,
+      "method": "严格规则",
+      "n": 500,
+      "coverage": 0.28,
+      "selective_accuracy": 0.9214285714285715,
+      "accepted_error_rate": 0.022,
+      "forced_accuracy": 0.736,
+      "overconfident_error_rate": 0.264,
+      "brier": 0.264,
+      "mean_unknown": 0.0,
+      "median_ms": 0.32610000016575214
+    },
+    {
+      "noise": 0.3,
+      "method": "标准D-S",
+      "n": 500,
+      "coverage": 0.872,
+      "selective_accuracy": 0.7339449541284404,
+      "accepted_error_rate": 0.232,
+      "forced_accuracy": 0.712,
+      "overconfident_error_rate": 0.114,
+      "brier": 0.207664147665313,
+      "mean_unknown": 0.058799004656127925,
+      "median_ms": 0.010300000212737359
+    },
+    {
+      "noise": 0.3,
+      "method": "仅折扣D-S",
+      "n": 500,
+      "coverage": 0.848,
+      "selective_accuracy": 0.7783018867924528,
+      "accepted_error_rate": 0.188,
+      "forced_accuracy": 0.712,
+      "overconfident_error_rate": 0.082,
+      "brier": 0.19786951757608953,
+      "mean_unknown": 0.09098994275335867,
+      "median_ms": 0.00830000044516055
+    },
+    {
+      "noise": 0.3,
+      "method": "折扣+Yager",
+      "n": 500,
+      "coverage": 0.446,
+      "selective_accuracy": 0.8834080717488789,
+      "accepted_error_rate": 0.052,
+      "forced_accuracy": 0.712,
+      "overconfident_error_rate": 0.038,
+      "brier": 0.1821915733697592,
+      "mean_unknown": 0.36768268075,
+      "median_ms": 0.007900000127847306
+    },
+    {
+      "noise": 0.3,
+      "method": "Noisy-OR",
+      "n": 500,
+      "coverage": 1.0,
+      "selective_accuracy": 0.6739999999999999,
+      "accepted_error_rate": 0.326,
+      "forced_accuracy": 0.674,
+      "overconfident_error_rate": 0.212,
+      "brier": 0.28259375,
+      "mean_unknown": 0.0,
+      "median_ms": 2.0464999997784616
+    },
+    {
+      "noise": 0.3,
+      "method": "严格规则",
+      "n": 500,
+      "coverage": 0.25,
+      "selective_accuracy": 0.848,
+      "accepted_error_rate": 0.038,
+      "forced_accuracy": 0.674,
+      "overconfident_error_rate": 0.326,
+      "brier": 0.326,
+      "mean_unknown": 0.0,
+      "median_ms": 0.5421999999271065
+    }
+  ],
+  "kernel_timing": [
+    {
+      "method": "dempster",
+      "sources": 3,
+      "median_ms": 0.008484799999981382
+    },
+    {
+      "method": "yager",
+      "sources": 3,
+      "median_ms": 0.009194533333356958
+    }
+  ],
+  "pruning": [
+    {
+      "rules": 283,
+      "near_miss": false,
+      "naive_ms": 0.27239999963057926,
+      "pruned_ms": 0.015300000086426735,
+      "speedup": 17.803921443911403,
+      "stats": {
+        "rules": 283,
+        "rounds": 1,
+        "agenda_scheduled": 16,
+        "evaluated": 16,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 566,
+        "prune_rate": 0.9717,
+        "near_miss_candidates": 283,
+        "near_miss_hits": 0
+      }
+    },
+    {
+      "rules": 283,
+      "near_miss": true,
+      "naive_ms": 0.9746000005179667,
+      "pruned_ms": 0.44890000026498456,
+      "speedup": 2.1710848740090505,
+      "stats": {
+        "rules": 283,
+        "rounds": 1,
+        "agenda_scheduled": 16,
+        "evaluated": 16,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 566,
+        "prune_rate": 0.9717,
+        "near_miss_candidates": 113,
+        "near_miss_hits": 12
+      }
+    },
+    {
+      "rules": 849,
+      "near_miss": false,
+      "naive_ms": 0.7230999999592314,
+      "pruned_ms": 0.02879999919969123,
+      "speedup": 25.10763958517693,
+      "stats": {
+        "rules": 849,
+        "rounds": 1,
+        "agenda_scheduled": 44,
+        "evaluated": 44,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 1698,
+        "prune_rate": 0.9741,
+        "near_miss_candidates": 849,
+        "near_miss_hits": 0
+      }
+    },
+    {
+      "rules": 849,
+      "near_miss": true,
+      "naive_ms": 3.0636999999842374,
+      "pruned_ms": 1.5810999993846053,
+      "speedup": 1.9377016008960146,
+      "stats": {
+        "rules": 849,
+        "rounds": 1,
+        "agenda_scheduled": 44,
+        "evaluated": 44,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 1698,
+        "prune_rate": 0.9741,
+        "near_miss_candidates": 337,
+        "near_miss_hits": 12
+      }
+    },
+    {
+      "rules": 1415,
+      "near_miss": false,
+      "naive_ms": 1.3837999995303107,
+      "pruned_ms": 0.04509999962465372,
+      "speedup": 30.682927074213598,
+      "stats": {
+        "rules": 1415,
+        "rounds": 1,
+        "agenda_scheduled": 72,
+        "evaluated": 72,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 2830,
+        "prune_rate": 0.9746,
+        "near_miss_candidates": 1415,
+        "near_miss_hits": 0
+      }
+    },
+    {
+      "rules": 1415,
+      "near_miss": true,
+      "naive_ms": 5.4870000003575115,
+      "pruned_ms": 2.83320000016829,
+      "speedup": 1.9366793731581207,
+      "stats": {
+        "rules": 1415,
+        "rounds": 1,
+        "agenda_scheduled": 72,
+        "evaluated": 72,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 2830,
+        "prune_rate": 0.9746,
+        "near_miss_candidates": 561,
+        "near_miss_hits": 12
+      }
+    },
+    {
+      "rules": 2830,
+      "near_miss": false,
+      "naive_ms": 2.862500000446744,
+      "pruned_ms": 0.05560000045079505,
+      "speedup": 51.483812540253524,
+      "stats": {
+        "rules": 2830,
+        "rounds": 1,
+        "agenda_scheduled": 142,
+        "evaluated": 142,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 5660,
+        "prune_rate": 0.9749,
+        "near_miss_candidates": 2830,
+        "near_miss_hits": 0
+      }
+    },
+    {
+      "rules": 2830,
+      "near_miss": true,
+      "naive_ms": 12.351899999885063,
+      "pruned_ms": 6.942500000150176,
+      "speedup": 1.7791717680400252,
+      "stats": {
+        "rules": 2830,
+        "rounds": 1,
+        "agenda_scheduled": 142,
+        "evaluated": 142,
+        "skipped_dead": 0,
+        "skipped_derived": 0,
+        "naive_scan_ops": 5660,
+        "prune_rate": 0.9749,
+        "near_miss_candidates": 1121,
+        "near_miss_hits": 12
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "reliability": 0.4,
+      "status": "ok",
+      "method": "yager",
+      "mass": {
+        "yes": 0.21340800000000004,
+        "no": 0.260608,
+        "unknown": 0.525984
+      },
+      "conflict": 0.14659200000000003,
+      "belief": 0.21340800000000004,
+      "plausibility": 0.739392,
+      "pignistic": 0.47640000000000005,
+      "decision": "待补采"
+    },
+    {
+      "reliability": 0.6,
+      "status": "ok",
+      "method": "yager",
+      "mass": {
+        "yes": 0.231552,
+        "no": 0.262752,
+        "unknown": 0.505696
+      },
+      "conflict": 0.30844800000000006,
+      "belief": 0.231552,
+      "plausibility": 0.737248,
+      "pignistic": 0.48440000000000005,
+      "decision": "待补采"
+    },
+    {
+      "reliability": 0.8,
+      "status": "ok",
+      "method": "yager",
+      "mass": {
+        "yes": 0.20966400000000002,
+        "no": 0.19846399999999995,
+        "unknown": 0.5918720000000001
+      },
+      "conflict": 0.5103360000000001,
+      "belief": 0.20966400000000002,
+      "plausibility": 0.801536,
+      "pignistic": 0.5056,
+      "decision": "待补采"
+    },
+    {
+      "reliability": 1.0,
+      "status": "ok",
+      "method": "yager",
+      "mass": {
+        "yes": 0.162,
+        "no": 0.08199999999999999,
+        "unknown": 0.756
+      },
+      "conflict": 0.738,
+      "belief": 0.162,
+      "plausibility": 0.918,
+      "pignistic": 0.54,
+      "decision": "待补采"
+    }
+  ],
+  "conflict_example": {
+    "status": "ok",
+    "model": "binary-memory-ds-v1",
+    "target": "F59",
+    "target_label": "定位支持：内存条异常",
+    "frame": [
+      "F59",
+      "not_F59"
+    ],
+    "source_count": 3,
+    "sources": [
+      {
+        "source": "memory_test",
+        "code": "E129",
+        "label": "默认参数内存诊断",
+        "positive": 0.9,
+        "negative": 0.75,
+        "reliability": 0.95,
+        "value": true,
+        "mass": {
+          "yes": 0.9,
+          "no": 0.0,
+          "unknown": 0.09999999999999998
+        },
+        "discounted_mass": {
+          "yes": 0.855,
+          "no": 0.0,
+          "unknown": 0.14500000000000002
+        }
+      },
+      {
+        "source": "cross_slot",
+        "code": "E131",
+        "label": "同条内存跨兼容插槽复测",
+        "positive": 0.85,
+        "negative": 0.55,
+        "reliability": 0.85,
+        "value": false,
+        "mass": {
+          "yes": 0.0,
+          "no": 0.55,
+          "unknown": 0.44999999999999996
+        },
+        "discounted_mass": {
+          "yes": 0.0,
+          "no": 0.4675,
+          "unknown": 0.5325
+        }
+      },
+      {
+        "source": "substitution",
+        "code": "E132",
+        "label": "同插槽正常内存替换对照",
+        "positive": 0.8,
+        "negative": 0.6,
+        "reliability": 0.9,
+        "value": false,
+        "mass": {
+          "yes": 0.0,
+          "no": 0.6,
+          "unknown": 0.4
+        },
+        "discounted_mass": {
+          "yes": 0.0,
+          "no": 0.54,
+          "unknown": 0.46
+        }
+      }
+    ],
+    "ignored_evidences": [],
+    "standard": {
+      "status": "ok",
+      "method": "dempster",
+      "mass": {
+        "yes": 0.6183206106870229,
+        "no": 0.3129770992366412,
+        "unknown": 0.06870229007633585
+      },
+      "conflict": 0.738,
+      "belief": 0.6183206106870229,
+      "plausibility": 0.6870229007633588,
+      "pignistic": 0.6526717557251909,
+      "decision": "支持内存条异常"
+    },
+    "discounted": {
+      "status": "ok",
+      "method": "dempster",
+      "mass": {
+        "yes": 0.5908950159021928,
+        "no": 0.3088947182430493,
+        "unknown": 0.10021026585475785
+      },
+      "conflict": 0.64556775,
+      "belief": 0.5908950159021928,
+      "plausibility": 0.6911052817569507,
+      "pignistic": 0.6410001488295718,
+      "decision": "待补采"
+    },
+    "robust": {
+      "status": "ok",
+      "method": "yager",
+      "mass": {
+        "yes": 0.20943225,
+        "no": 0.10948225000000002,
+        "unknown": 0.6810855
+      },
+      "conflict": 0.64556775,
+      "belief": 0.20943225,
+      "plausibility": 0.89051775,
+      "pignistic": 0.549975,
+      "decision": "待补采"
+    },
+    "hybrid": {
+      "rule_conclusions": [],
+      "target_rule_fired": false,
+      "bayes_confidence": 0.0,
+      "recommendation": "证据存在冲突或不足，优先复测后再定位"
+    },
+    "calibrated": false,
+    "disclaimer": "教学模型，质量分配与可靠度均为显式假设，尚未经实机数据标定。Bel/Pl 是信任区间，BetP 是决策用概率转换，不是实测故障率。三项测试假设条件独立；同一次检测的重复记录不可当作独立证据。"
+  }
+}

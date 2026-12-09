@@ -1,0 +1,128 @@
+{
+  "base": {
+    "rules": 283,
+    "symbols": 896,
+    "observations": 629
+  },
+  "scale": [
+    {
+      "rules": 283,
+      "naive_ms": 0.135,
+      "prune_ms": 0.009,
+      "speedup": 15.0,
+      "naive_ops": 566,
+      "prune_ops": 18,
+      "prune_rate": 0.9682,
+      "naive_ms_full": 0.4825,
+      "prune_ms_full": 0.2509,
+      "speedup_full": 1.92,
+      "nm_candidates": 113
+    },
+    {
+      "rules": 849,
+      "naive_ms": 0.4063,
+      "prune_ms": 0.0152,
+      "speedup": 26.73,
+      "naive_ops": 1698,
+      "prune_ops": 46,
+      "prune_rate": 0.9729,
+      "naive_ms_full": 1.4937,
+      "prune_ms_full": 0.7594,
+      "speedup_full": 1.97,
+      "nm_candidates": 337
+    },
+    {
+      "rules": 1415,
+      "naive_ms": 0.7244,
+      "prune_ms": 0.0221,
+      "speedup": 32.78,
+      "naive_ops": 2830,
+      "prune_ops": 74,
+      "prune_rate": 0.9739,
+      "naive_ms_full": 2.5422,
+      "prune_ms_full": 1.2828,
+      "speedup_full": 1.98,
+      "nm_candidates": 561
+    },
+    {
+      "rules": 2830,
+      "naive_ms": 1.4566,
+      "prune_ms": 0.0393,
+      "speedup": 37.06,
+      "naive_ops": 5660,
+      "prune_ops": 144,
+      "prune_rate": 0.9746,
+      "naive_ms_full": 5.4545,
+      "prune_ms_full": 2.7382,
+      "speedup_full": 1.99,
+      "nm_candidates": 1121
+    }
+  ],
+  "cases": [
+    {
+      "case": "刚进入（无观测）",
+      "naive_ms": 0.4157,
+      "prune_ms": 0.2485,
+      "speedup": 1.67,
+      "prune_ops": 14,
+      "naive_ops": 283,
+      "nm_candidates": 112
+    },
+    {
+      "case": "答第 1 问",
+      "naive_ms": 0.4301,
+      "prune_ms": 0.2583,
+      "speedup": 1.67,
+      "prune_ops": 14,
+      "naive_ops": 283,
+      "nm_candidates": 112
+    },
+    {
+      "case": "答第 3 问",
+      "naive_ms": 0.4324,
+      "prune_ms": 0.2482,
+      "speedup": 1.74,
+      "prune_ops": 14,
+      "naive_ops": 283,
+      "nm_candidates": 112
+    },
+    {
+      "case": "选方向（20 项）",
+      "naive_ms": 0.5293,
+      "prune_ms": 0.2698,
+      "speedup": 1.96,
+      "prune_ops": 34,
+      "naive_ops": 566,
+      "nm_candidates": 120
+    },
+    {
+      "case": "全真（629 项）",
+      "naive_ms": 0.5548,
+      "prune_ms": 0.7043,
+      "speedup": 0.79,
+      "prune_ops": 274,
+      "naive_ops": 566,
+      "nm_candidates": 283
+    },
+    {
+      "case": "全假（629 项）",
+      "naive_ms": 0.3387,
+      "prune_ms": 0.3521,
+      "speedup": 0.96,
+      "prune_ops": 283,
+      "naive_ops": 566,
+      "nm_candidates": 283
+    }
+  ],
+  "index_cost": {
+    "rules": 2830,
+    "build_ms": 4.21,
+    "us_per_rule": 1.49,
+    "symbols": 6341,
+    "conclusions": 2660,
+    "short_e": 1120,
+    "f_rules": 140,
+    "loop_1000_ms": 299.1,
+    "per_run_ms": 0.2991
+  }
+}
